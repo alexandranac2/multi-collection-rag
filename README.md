@@ -1,6 +1,6 @@
 # RAG Package 🚀
 
-A production-ready, multi-collection RAG (Retrieval-Augmented Generation) system that you can reuse across all your projects. Built with Docling, ChromaDB, and OpenAI embeddings.
+An experimental, multi-collection RAG (Retrieval-Augmented Generation) system that you can reuse across all your projects. Built with Docling, ChromaDB, and OpenAI embeddings.
 
 Perfect for handling multiple document types: user manuals, company policies, legal contracts, and more — all in separate, queryable collections.
 
